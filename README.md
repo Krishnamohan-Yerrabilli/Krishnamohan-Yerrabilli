@@ -22,4 +22,4 @@ I work a night shift in Bengaluru to fund this rebuild and document every lab—
 - **Long-term:** Systems/DevOps Engineer building real infrastructure from the ground up
 
 ---
-*No fake POCs. No motivational noise. Just logs, failures, and fixes.*
+All labs in this repo are rebuilt from first principles with raw terminal proofs and failure-to-fix logs.
